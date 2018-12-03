@@ -21,7 +21,7 @@ How:
  
 
 To Be Completed:
-Seeking advisment
+Seeking advisement
 Game: 
 
 CryptoKitties was for serious people who pretend to be silly.
@@ -30,7 +30,7 @@ GoalZapp is for silly people who pretend to be serious.
   - Suggest ('Zapp') Step (need 'unactived' zapp token)
   - Suggested Step Accepted ('Zapped Back', completes 'the circuit')
   - Zapp token now 'live' (activated, has network value), ['tokenomics' HELLLP]
-  - [de la Rouviere- 'issue collectables!'] 
+  - [de la Rouviere- 'issue collectibles!'] 
   - NFT issued if you 'smash' goal [complete it]
   - NFT called a Decc (as in you get decc'd out if you complete your goals, leaderboard 'highly decorated')
 - uPort sibil resistance
@@ -58,7 +58,7 @@ $ npm start
 ### Todos
 
  - Soak up 'tokenomics'
- - Apply solid, non-opportunitist token design
+ - Apply solid, non-opportunistic token design
 
 License
 ----
